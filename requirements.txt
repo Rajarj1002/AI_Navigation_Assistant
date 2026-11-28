@@ -1,0 +1,20 @@
+# Requirements for AI Navigation Assistant
+# Edge-optimized dependencies for NVIDIA Jetson Orin Nano, Raspberry Pi 5, and PC simulation
+
+numpy>=1.23.0
+scipy>=1.9.0
+pyyaml>=6.0
+pydantic>=2.0.0
+
+# Computer Vision & Sensor drivers
+opencv-python-headless>=4.8.0
+# depthai>=2.24.0   # Required for Luxonis OAK-D Pro hardware; mocked if not installed
+# onnxruntime>=1.15.0 # Required for host fallback inference
+
+# Audio & Speech
+# sounddevice>=0.4.6 # Required for live audio playback; fallback mocked if audio card unavailable
+# pyttsx3>=2.90      # Fast edge TTS for Tier 2 and Tier 3
+
+# Fast-Path Testing & Utilities
+pytest>=7.0.0
+pytest-asyncio>=0.21.0

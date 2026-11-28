@@ -1,0 +1,69 @@
+audio:
+  sample_rate: 44100
+  spatial_pan_inter_aural_delay_ms: 0.65
+  tier1_beep_duration_s: 0.12
+  tier1_beep_freq_hz: 1760
+  tier2_cue_interval_s: 2.5
+  tts_rate: 190
+camera_intrinsics:
+  cx: 320.0
+  cy: 240.0
+  fps: 30
+  fx: 500.0
+  fy: 500.0
+  height: 480
+  width: 640
+companion_app:
+  ble_service_uuid: 0000ffe0-0000-1000-8000-00805f9b34fb
+  server_host: 0.0.0.0
+  server_port: 8080
+  telemetry_log_path: telemetry_flight_log.csv
+depth_sampling:
+  max_valid_depth_m: 8.0
+  min_valid_depth_m: 0.25
+  nearest_percentile_high: 20.0
+  nearest_percentile_low: 10.0
+haptics:
+  left_motor_pin: 18
+  pwm_frequency_hz: 200
+  right_motor_pin: 19
+  tier1_duty_cycle: 1.0
+  tier1_pulse_duration_s: 0.25
+  tier2_duty_cycle: 0.45
+mount_calibration:
+  baseline_pitch_deg: 12.21
+  baseline_roll_deg: 0.09
+  camera_height_m: 1.346
+  forward_lean_threshold_deg: 25.0
+  user_height_m: 1.75
+oakd:
+  auto_ir_toggle: true
+  imu_frequency_hz: 100
+  ir_flood_current_ma: 0
+  ir_laser_current_ma: 800
+  outdoor_exposure_threshold_us: 1500
+  stereo_confidence_threshold: 200
+ransac_floor:
+  decimation_stride: 4
+  distance_threshold_m: 0.04
+  drop_off_threshold_m: 0.15
+  max_iterations: 35
+  min_inlier_ratio: 0.35
+  roi_bottom_fraction: 0.3
+sensory_filter:
+  cooldown_hum_volume: 0.25
+  hysteresis_consecutive_frames: 3
+  tier1_clear_distance_m: 1.8
+  tier1_trigger_distance_m: 1.5
+  tier2_trigger_distance_m: 4.0
+  wall_following_cooldown_s: 3.5
+system:
+  device_name: Orin-Nano-Nav-Edge
+  max_latency_budget_ms: 100.0
+  mode: simulation
+thermal_power:
+  duty_cycle_vlm: true
+  max_user_motion_displacement_m: 1.8
+  profile: jetson_15w
+  scene_change_depth_delta_threshold: 0.35
+  vlm_staleness_threshold_s: 3.5
